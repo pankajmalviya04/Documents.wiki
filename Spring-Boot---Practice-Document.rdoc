@@ -1,4 +1,4 @@
-=== # Practice Topics for Spring Boot
+((*= # Practice Topics for Spring Boot*))
 1. Form validation using message.property file
 2. Save data using JPA 
 3. populate data using JPA and JSON
@@ -8,9 +8,9 @@
 7. Add books in UI by providing each type of fields ex. checkbox, 
 8. Provide different types of access for different types of category
 9. Role should be provided from database check.(should not be hardcoded)
-= 10. ENJOY YOU SUCCESS WITH BEER.
+=== 10. ENJOY YOU SUCCESS WITH BEER.
 
-== # Completed
+((*= # Completed*))
 1. Basic Role based security
 2. Form based validation
 3. custom annotation for form validation
